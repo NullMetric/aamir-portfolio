@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aamir Waqar — Aspiring AI/ML Engineer</title>
+<meta name="description" content="Aamir Waqar is a final-year B.Tech CSE student building computer-vision and LLM applications with YOLOv8, Gemini API, Python, FastAPI and Node.js. Seeking AI/ML internships in Noida, Greater Noida, Delhi NCR and remote.">
+<meta name="author" content="Aamir Waqar">
+<meta name="theme-color" content="#070b14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aamir Waqar — Aspiring AI/ML Engineer">
+<meta property="og:description" content="Computer vision (YOLOv8) and LLM applications with Python, FastAPI and Node.js. Final-year B.Tech CSE ’27, seeking AI/ML internships.">
+<meta property="og:url" content="https://nullmetric.github.io/aamir-portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23070b14'/%3E%3Ctext x='50' y='66' font-size='52' font-family='Arial' font-weight='700' fill='%2338bdf8' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Aamir Waqar","jobTitle":"Aspiring AI/ML Engineer","url":"https://nullmetric.github.io/aamir-portfolio/","sameAs":["https://github.com/NullMetric","https://www.linkedin.com/in/aamir-waqar"],"address":{"@type":"PostalAddress","addressLocality":"Noida","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"KCC Institute of Technology and Management"}}
+</script>
+<style>
+:root{
+  --bg:#070b14; --bg2:#0b1220; --card:rgba(255,255,255,.045); --card2:rgba(255,255,255,.07);
+  --line:rgba(148,197,255,.16); --text:#eef4ff; --muted:#a7b6cc; --faint:#7286a3;
+  --accent:#38bdf8; --accent2:#818cf8; --accent3:#34d399; --radius:20px;
+  --shadow:0 24px 60px rgba(0,0,0,.45); --max:1120px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+::selection{background:rgba(56,189,248,.35)}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.glow{position:fixed;inset:0;pointer-events:none;z-index:-1;background:
+  radial-gradient(700px 420px at 12% -5%,rgba(56,189,248,.16),transparent 60%),
+  radial-gradient(700px 460px at 88% 8%,rgba(129,140,248,.15),transparent 60%),
+  radial-gradient(800px 520px at 50% 110%,rgba(52,211,153,.08),transparent 60%),var(--bg)}
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(7,11,20,.72);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:-.02em}
+.logo-mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04101e;font-size:19px}
+.logo small{display:block;font-weight:600;color:var(--muted);font-size:12px;letter-spacing:.04em}
+nav.links{display:flex;gap:26px;align-items:center}
+nav.links a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:600;transition:color .2s}
+nav.links a:hover,nav.links a:focus-visible{color:var(--text)}
+.nav-cta{border:1px solid var(--line);padding:9px 16px;border-radius:999px;color:var(--text)!important;background:var(--card)}
+.nav-cta:hover{border-color:rgba(56,189,248,.55)}
+.hero{padding:96px 0 72px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.08);color:#a7f3d0;padding:7px 14px;border-radius:999px;font-size:13.5px;font-weight:700;letter-spacing:.02em}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent3);box-shadow:0 0 0 0 rgba(52,211,153,.5);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+h1{font-size:clamp(44px,7.2vw,78px);line-height:1.04;letter-spacing:-.035em;margin:26px 0 18px;font-weight:850}
+.grad{background:linear-gradient(92deg,var(--accent),var(--accent2) 55%,var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(17px,2.3vw,20.5px);color:var(--muted);max-width:760px}
+.lede strong{color:var(--text)}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:750;font-size:15.5px;padding:14px 24px;border-radius:999px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn-primary{background:linear-gradient(92deg,var(--accent),var(--accent2));color:#04101e;box-shadow:0 14px 34px rgba(56,189,248,.28)}
+.btn-ghost{border:1px solid var(--line);background:var(--card);color:var(--text)}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.stat b{display:block;font-size:27px;letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:78px 0}
+.sec-head{max-width:720px;margin-bottom:40px}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px}
+h2{font-size:clamp(30px,4.4vw,44px);letter-spacing:-.03em;line-height:1.12;margin:10px 0 12px}
+.sec-head p{color:var(--muted);font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .25s,border-color .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);border-color:rgba(56,189,248,.45);box-shadow:var(--shadow)}
+.card .icon{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;font-size:24px;margin-bottom:18px;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.25)}
+.card h3{font-size:21px;letter-spacing:-.015em;margin-bottom:9px}
+.card p{color:var(--muted);font-size:15.5px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{font-size:12.5px;font-weight:700;color:#bae6fd;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.22);padding:5px 11px;border-radius:999px}
+.card .more{margin-top:20px;font-weight:750;color:var(--accent);text-decoration:none;font-size:15px}
+.card .more:hover{text-decoration:underline}
+.badge{align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#a7f3d0;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.3);padding:4px 10px;border-radius:999px;margin-bottom:14px}
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px}
+.panel p{color:var(--muted);font-size:16.5px}
+.panel p+p{margin-top:14px}
+.panel strong{color:var(--text)}
+.fact{display:flex;justify-content:space-between;gap:18px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.fact:last-child{border-bottom:0}
+.fact span{color:var(--faint);font-weight:650}
+.fact b{text-align:right;font-weight:700}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill-group h3{font-size:17px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1px solid var(--line);background:var(--card);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:650;color:#dbeafe;transition:border-color .2s,transform .2s}
+.chip:hover{border-color:rgba(56,189,248,.55);transform:translateY(-2px)}
+.timeline{display:grid;gap:16px}
+.award{display:flex;gap:20px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px}
+.award .medal{font-size:30px;line-height:1.2}
+.award h3{font-size:18.5px}
+.award p{color:var(--muted);font-size:15px}
+.award .when{margin-left:auto;color:var(--accent);font-weight:800;white-space:nowrap}
+.contact-box{text-align:center;background:linear-gradient(180deg,rgba(56,189,248,.1),var(--card));border:1px solid rgba(56,189,248,.3);border-radius:28px;padding:60px 32px}
+.contact-box h2{margin-top:0}
+.contact-box p{color:var(--muted);max-width:620px;margin:0 auto;font-size:17px}
+.contact-box .cta-row{justify-content:center}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--faint);font-size:14.5px}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer a{color:var(--muted);text-decoration:none;font-weight:650}
+footer a:hover{color:var(--text)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.grid,.skills-grid{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){nav.links a:not(.nav-cta){display:none}.grid,.skills-grid{grid-template-columns:1fr}.hero{padding:64px 0 48px}section{padding:56px 0}.award{flex-wrap:wrap}.award .when{margin-left:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.dot{animation:none}.btn,.card,.chip{transition:none}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Aamir Waqar — home">
+      <span class="logo-mark" aria-hidden="true">A</span>
+      <span>Aamir Waqar<small>AI / ML ENGINEER</small></span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Open to AI/ML internships — can start immediately</span>
+    <h1>Building AI that<br><span class="grad">sees, understands</span><br>and helps people.</h1>
+    <p class="lede">I’m <strong>Aamir Waqar</strong>, a final-year <strong>B.Tech CSE student (2027)</strong> in Noida / Greater Noida. I build <strong>computer-vision systems with YOLOv8</strong> and <strong>LLM applications with Gemini APIs</strong>, backed by Python, FastAPI and Node.js services.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#projects">View my projects →</a>
+      <a class="btn btn-ghost" href="https://github.com/NullMetric" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/aamir-waqar" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <div class="stats" aria-label="Highlights">
+      <div class="stat"><b>YOLOv8</b><span>Computer vision &amp; object detection</span></div>
+      <div class="stat"><b>Gemini API</b><span>LLM apps &amp; prompt engineering</span></div>
+      <div class="stat"><b>Top 25</b><span>HackIndia 2026</span></div>
+      <div class="stat"><b>2027</b><span>B.Tech CSE, KCC Institute (AKTU)</span></div>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Featured work</p>
+        <h2>Projects with real-world purpose</h2>
+        <p>From detecting damaged roads before they cause accidents, to an AI companion that supports mental wellbeing.</p>
+      </div>
+      <div class="grid">
+        <article class="card reveal">
+          <span class="badge">Capstone · In progress</span>
+          <div class="icon" aria-hidden="true">🚧</div>
+          <h3>Smart Road Safety Platform</h3>
+          <p>AI road-damage detection platform. A YOLOv8 object-detection model identifies road damage, served through a FastAPI backend, with PostGIS and Leaflet.js mapping detections in real time for faster, data-driven repairs. Targeting mAP@0.5 ≥ 70%.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">YOLOv8</span><span class="tag">FastAPI</span><span class="tag">PostGIS</span><span class="tag">Leaflet.js</span></div>
+        </article>
+        <article class="card reveal">
+          <span class="badge">In progress</span>
+          <div class="icon" aria-hidden="true">🌿</div>
+          <h3>Serenity</h3>
+          <p>Mental-wellness web app with a Gemini-powered AI assistant, mood tracking and journaling — designed to make support approachable for students and professionals. Built with Node.js and the Gemini API, deployed on Render.</p>
+          <div class="tags"><span class="tag">Node.js</span><span class="tag">Gemini API</span><span class="tag">LLM</span><span class="tag">JavaScript</span><span class="tag">Render</span></div>
+          <a class="more" href="https://github.com/NullMetric/Serenity" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+        <article class="card reveal">
+          <span class="badge">Hackathon</span>
+          <div class="icon" aria-hidden="true">🛡️</div>
+          <h3>Rakshak</h3>
+          <p>A community-driven safety intelligence platform that uses crowdsourced data to surface local safety signals — built with a geospatial, people-first approach to safer neighbourhoods.</p>
+          <div class="tags"><span class="tag">Crowdsourcing</span><span class="tag">Geospatial</span><span class="tag">Web app</span><span class="tag">HTML</span></div>
+          <a class="more" href="https://github.com/NullMetric/Rakshak" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">About</p>
+        <h2>Engineer first, builder always</h2>
+      </div>
+      <div class="about-grid">
+        <div class="panel reveal">
+          <p>I’m a final-year Computer Science student at <strong>KCC Institute of Technology and Management (AKTU)</strong>, focused on applied AI — the kind that ships, serves real users and solves a concrete problem.</p>
+          <p>My work sits where <strong>machine learning meets product engineering</strong>: training and serving vision models, integrating LLM APIs with sensible guardrails and fallbacks, and building the FastAPI / Node.js backends and interfaces around them.</p>
+          <p>I’m currently seeking <strong>AI/ML, computer-vision and Python/backend internships</strong> in Noida, Greater Noida, Delhi NCR or remote — and I can start immediately.</p>
+        </div>
+        <div class="panel reveal" aria-label="Quick facts">
+          <div class="fact"><span>Based in</span><b>Noida / Greater Noida, India</b></div>
+          <div class="fact"><span>Education</span><b>B.Tech CSE ’27 · CGPA 7.5</b></div>
+          <div class="fact"><span>Focus</span><b>AI/ML · Computer Vision · LLMs</b></div>
+          <div class="fact"><span>Open to</span><b>On-site · Hybrid · Remote</b></div>
+          <div class="fact"><span>Availability</span><b>Immediate</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Toolbox</p>
+        <h2>Skills &amp; technologies</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="panel skill-group reveal">
+          <h3>🤖 AI / Machine Learning</h3>
+          <div class="chips"><span class="chip">Python</span><span class="chip">YOLOv8</span><span class="chip">Computer Vision</span><span class="chip">Machine Learning</span><span class="chip">Gemini API</span><span class="chip">LLM Integrations</span><span class="chip">Prompt Engineering</span></div>
+        </div>
+        <div class="panel skill-group reveal">
+          <h3>⚙️ Backend &amp; Data</h3>
+          <div class="chips"><span class="chip">FastAPI</span><span class="chip">Node.js</span><span class="chip">REST APIs</span><span class="chip">PostgreSQL</span><span class="chip">PostGIS</span><span class="chip">C++</span><span class="chip">Data Structures</span></div>
+        </div>
+        <div class="panel skill-group reveal">
+          <h3>🎨 Frontend &amp; Tools</h3>
+          <div class="chips"><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Leaflet.js</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Render</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Recognition</p>
+        <h2>Hackathons &amp; achievements</h2>
+      </div>
+      <div class="timeline">
+        <div class="award reveal"><span class="medal" aria-hidden="true">🏅</span><div><h3>Top 25 — HackIndia</h3><p>Placed in the Top 25 at HackIndia, building under real competition pressure with a small team.</p></div><span class="when">2026</span></div>
+        <div class="award reveal"><span class="medal" aria-hidden="true">🏆</span><div><h3>Finalist — HackIndia Spark-4</h3><p>Reached the finals at HackIndia Spark-4 with team Voyager Blitz.</p></div><span class="when">2025</span></div>
+        <div class="award reveal"><span class="medal" aria-hidden="true">💡</span><div><h3>Participant — Hackamania, Microsoft Gurugram</h3><p>Built and pitched at Hackamania hosted at Microsoft’s Gurugram campus.</p></div><span class="when">2025</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box reveal">
+        <h2>Let’s build something intelligent.</h2>
+        <p>I’m looking for AI/ML internship opportunities where I can contribute from day one — computer vision, LLM applications or Python backends. The fastest way to reach me is email or LinkedIn.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:amirwaqar82100@gmail.com">✉️ Email me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/aamir-waqar" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/NullMetric" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Aamir Waqar · Noida / Greater Noida, India</span>
+    <span><a href="https://github.com/NullMetric" target="_blank" rel="noopener">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/aamir-waqar" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:amirwaqar82100@gmail.com">Email</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
